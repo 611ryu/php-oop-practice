@@ -1,4 +1,3 @@
-cat << 'EOF' > ~/php-practice/src/7-3-4_hands-on/practice/user.php
 <?php
 
 declare(strict_types=1);
@@ -54,4 +53,3 @@ $users = [
     <?php endforeach; ?>
 </body>
 </html>
-EOF
